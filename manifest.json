@@ -1,6 +1,6 @@
 {
-  "name": "Glass Cup V60",
-  "short_name": "Glass Cup",
+  "name": "Beans Buddy",
+  "short_name": "Beans Buddy",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
