@@ -2,7 +2,7 @@
 
 A V60 pour-over coffee guide for home brewers. Set your coffee dose and ratio, press Start, and Beans Buddy tells you when to pour and to what weight, from bloom to drawdown.
 
-**[Open the app](https://evilmade.github.io/Beans-Buddy/)**
+**[Open the app](https://evilmade.github.io/beans-buddy/)**
 
 <p>
   <img src="docs/ready.jpg" width="250" alt="Ready to brew: a ceramic V60 dripper on an empty glass server, with the timer at 0:00">
@@ -35,7 +35,7 @@ You need a kitchen or coffee scale. The app shows how much you should have poure
 
 ## Install it on an iPhone
 
-1. Open the [app](https://evilmade.github.io/Beans-Buddy/) in Safari.
+1. Open the [app](https://evilmade.github.io/beans-buddy/) in Safari.
 2. Tap Share. If you don't see it, tap ••• first.
 3. Choose **Add to Home Screen**. Keep **Open as Web App** on if it's shown, then tap **Add**.
 
@@ -46,8 +46,8 @@ The chime doesn't play while the phone is locked, and Safari doesn't let web app
 There is nothing to install or build. Serve the folder with any web server, for example:
 
 ```sh
-git clone https://github.com/evilmade/Beans-Buddy.git
-cd Beans-Buddy
+git clone https://github.com/evilmade/beans-buddy.git
+cd beans-buddy
 python3 -m http.server 8000
 ```
 
@@ -65,4 +65,4 @@ The site is hosted on GitHub Pages and updates when a change reaches `main`.
 
 ## Feedback
 
-Found a bug or have an idea? [Open an issue](https://github.com/evilmade/Beans-Buddy/issues).
+Found a bug or have an idea? [Open an issue](https://github.com/evilmade/beans-buddy/issues).
